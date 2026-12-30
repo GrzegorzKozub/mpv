@@ -18,7 +18,7 @@ local function y()
 end
 
 local function text()
-  return mp.get_property_bool 'fullscreen' and '󰊔' or '󰊓'
+  return mp.get_property_bool 'fullscreen' and '󰊔' or '󰊓' -- 󰊔 nf-md-fullscreen_exit, 󰊓 nf-md-fullscreen
 end
 
 local function hover(arg)

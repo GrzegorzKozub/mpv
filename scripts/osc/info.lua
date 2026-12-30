@@ -32,7 +32,7 @@ local function text()
   if bitrate then
     table.insert(info, math.floor(bitrate / 1000 + 0.5) .. ' kbps')
   end
-  return table.concat(info, ' · ')
+  return table.concat(info, ' · ') -- · u+00b7 middle dot
 end
 
 function M.reset()

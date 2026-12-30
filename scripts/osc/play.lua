@@ -14,7 +14,7 @@ local function y()
 end
 
 local function text()
-  return mp.get_property_bool 'pause' and '󰐊' or '󰏤'
+  return mp.get_property_bool 'pause' and '󰐊' or '󰏤' -- 󰐊 nf-md-play, 󰏤 nf-md-pause
 end
 
 local function hover(arg)

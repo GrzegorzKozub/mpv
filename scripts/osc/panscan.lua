@@ -18,7 +18,7 @@ local function y()
 end
 
 local function text()
-  return mp.get_property_number 'panscan' ~= 0.0 and '󰆠' or '󰆞'
+  return mp.get_property_number 'panscan' ~= 0.0 and '󰆠' or '󰆞' -- 󰆠 nf-md-crop_landscape, 󰆞 nf-md-crop
 end
 
 local function hover(arg)

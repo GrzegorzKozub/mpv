@@ -23,7 +23,7 @@ end
 
 local function text()
   return format.time(mp.get_property_number('time-pos', 0))
-    .. ' · '
+    .. ' · ' -- · u+00b7 middle dot
     .. format.time(mp.get_property_number('duration', 0))
 end
 

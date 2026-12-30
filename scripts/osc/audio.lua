@@ -79,7 +79,10 @@ end
 
 function M.osd()
   return tracks.any 'audio'
-      and tags.get(button_fg) .. '󰓃' .. '\n' .. tags.get(label_fg) .. label_text()
+      and tags.get(button_fg) .. '󰓃'
+      .. '\n'
+      .. tags.get(label_fg)
+      .. label_text() -- 󰓃 nf-md-speaker
     or ''
 end
 

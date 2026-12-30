@@ -23,7 +23,7 @@ local function text()
   --   or mp.get_property 'metadata/by-key/Artist'
   --   or ''
   local artist = mp.get_property 'metadata/by-key/Artist' or ''
-  return artist ~= '' and title .. ' · ' .. artist or title
+  return artist ~= '' and title .. ' · ' .. artist or title -- · u+00b7 middle dot
 end
 
 function M.reset()

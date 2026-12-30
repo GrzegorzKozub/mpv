@@ -44,7 +44,7 @@ function M.update()
 end
 
 function M.osd()
-  return playlist.has_next() and tags.get(fg) .. '󰒭' or ''
+  return playlist.has_next() and tags.get(fg) .. '󰒭' or '' -- 󰒭 nf-md-skip_next
 end
 
 function M.handlers()

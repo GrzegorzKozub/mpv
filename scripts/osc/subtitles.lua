@@ -79,7 +79,7 @@ end
 
 function M.osd()
   return tracks.any 'sub'
-      and tags.get(button_fg) .. '󰨗' .. '\n' .. tags.get(label_fg) .. label_text()
+      and tags.get(button_fg) .. '󰨗' .. '\n' .. tags.get(label_fg) .. label_text() -- 󰨗 nf-md-subtitles_outline
     or ''
 end
 
